@@ -1,0 +1,7 @@
+# Don't upload backend dependencies
+node_modules/
+
+# Optional / recommended
+.env
+logs
+*.log
